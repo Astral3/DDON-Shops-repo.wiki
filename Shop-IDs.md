@@ -1,32 +1,32 @@
 The following are known Vendor IDs:
 
-White Dragon Temple
-42 - Vicelot's Item Shop/Tonio's Item Shop/Ellen's Item Shop
-44 - Kittredge's Material Shop
-45 - Carl's General Shop
-51 - Fabio's General Shop (High Orb Exchange)
-52 - Colette's Weapon Shop
-53 - Ferguson's Armor Shop
-122 - Sally's General Shop*
+# White Dragon Temple
+* 42 - Vicelot's Item Shop/Tonio's Item Shop/Ellen's Item Shop
+* 44 - Kittredge's Material Shop
+* 45 - Carl's General Shop
+* 51 - Fabio's General Shop (High Orb Exchange)
+* 52 - Colette's Weapon Shop
+* 53 - Ferguson's Armor Shop
+* 122 - Sally's General Shop*
 
-Tel
-50 - Loura's Item Shop (Pedro's General Store)
-60 - Eterna's Equipment Shop (Eterna's Outfitter)
+# Tel
+* 50 - Loura's Item Shop (Pedro's General Store)
+* 60 - Eterna's Equipment Shop (Eterna's Outfitter)
 
-Rotes
-42 - Rosa's Item Shop
-105 - Walter's Material Shop
+# Rotes
+* 42 - Rosa's Item Shop
+* 105 - Walter's Material Shop
 
-Lynwood
+# Lynwood
 106 - Miranda's Material Shop
 61 - Yanks' Equipment Shop (Yanks' Weapon Shop)
 
-Hidden Village Piremoth
+# Hidden Village Piremoth
 234 - Andrea's General Shop
 
-Hobolic Cave
-46 - Goblin King Gilstan
-120 - Ugau's General Store
+# Hobolic Cave
+* 46 - Goblin King Gilstan
+* 120 - Ugau's General Store
 
-Pawn Cathedral
-47 - Alvar
+# Pawn Cathedral
+* 47 - Alvar
