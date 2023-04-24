@@ -18,11 +18,11 @@ The following are known Vendor IDs:
 * 105 - Walter's Material Shop
 
 # Lynwood
-106 - Miranda's Material Shop
-61 - Yanks' Equipment Shop (Yanks' Weapon Shop)
+* 106 - Miranda's Material Shop
+* 61 - Yanks' Equipment Shop (Yanks' Weapon Shop)
 
 # Hidden Village Piremoth
-234 - Andrea's General Shop
+* 234 - Andrea's General Shop
 
 # Hobolic Cave
 * 46 - Goblin King Gilstan
