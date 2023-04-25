@@ -10,11 +10,11 @@ The following are known Vendor IDs:
 * 122 - Sally's General Shop*
 
 # Tel
-* 59 - Loura's Item Shop (Pedro's General Store)
+* 59 - Loura's Item Shop (Pedro's General Store) - **Updated**
 * 60 - Eterna's Equipment Shop (Eterna's Outfitter)
 
 # Rotes
-* 42 - Rosa's Item Shop
+* 42 - Rosa's Item Shop - **Updated**
 * 105 - Walter's Material Shop
 
 # Lynwood
@@ -25,8 +25,8 @@ The following are known Vendor IDs:
 * 234 - Andrea's General Shop
 
 # Hobolic Cave
-* 46 - Goblin King Gilstan
-* 120 - Ugau's General Store
+* 46 - Goblin King Gilstan - **Updated**
+* 120 - Ugau's General Store - **Updated**
 
 # Pawn Cathedral
-* 47 - Alvar
+* 47 - Alvar - **Updated**
