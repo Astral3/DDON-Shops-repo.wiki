@@ -10,7 +10,7 @@ The following are known Vendor IDs:
 * 122 - Sally's General Shop*
 
 # Tel
-* 50 - Loura's Item Shop (Pedro's General Store)
+* 59 - Loura's Item Shop (Pedro's General Store)
 * 60 - Eterna's Equipment Shop (Eterna's Outfitter)
 
 # Rotes
