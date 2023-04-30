@@ -19,7 +19,7 @@ The following are known Vendor IDs:
 
 # Lynwood
 * 106 - Miranda's Material Shop
-* 61 - Yanks' Equipment Shop (Yanks' Weapon Shop)
+* 61 - Yanks' Equipment Shop (Yanks' Weapon Shop) _**Updated**_
 
 # Hidden Village Piremoth
 * 234 - Andrea's General Shop
