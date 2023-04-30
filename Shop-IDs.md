@@ -11,11 +11,11 @@ The following are known Vendor IDs:
 
 # Tel
 * 59 - Loura's Item Shop (Pedro's General Store) - **_Updated_**
-* 60 - Eterna's Equipment Shop (Eterna's Outfitter)
+* 60 - Eterna's Equipment Shop (Eterna's Outfitter) - **_Updated_**
 
 # Rotes
 * 42 - Rosa's Item Shop - **_Updated_**
-* 105 - Walter's Material Shop
+* 105 - Walter's Material Shop - _**Updated**_
 
 # Lynwood
 * 106 - Miranda's Material Shop
