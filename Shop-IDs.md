@@ -16,7 +16,7 @@ The following are known Vendor IDs:
 # Rotes
 * 42 - Rosa's Item Shop - **_Updated_**
 * 105 - Walter's Material Shop - _**Updated**_
-* 122 - Waitress Mystera
+* 122 - Waitress Mystera - _**Updated**_
 
 # Lynwood
 * 106 - Miranda's Material Shop
