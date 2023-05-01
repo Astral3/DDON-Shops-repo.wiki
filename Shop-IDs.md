@@ -7,7 +7,7 @@ The following are known Vendor IDs:
 * 51 - Fabio's General Shop (High Orb Exchange)
 * 52 - Colette's Weapon Shop
 * 53 - Ferguson's Armor Shop
-* 122 - Sally's General Shop*
+* 122 - Sally's General Shop/Mystera's Waitress Shop - **_Updated_** Note: This is a shared vendor.
 
 # Tel
 * 59 - Loura's Item Shop (Pedro's General Store) - **_Updated_** Note: This is a shared vendor.
@@ -16,7 +16,6 @@ The following are known Vendor IDs:
 # Rotes
 * 42 - Rosa's Item Shop - **_Updated_**
 * 105 - Walter's Material Shop - _**Updated**_
-* 122 - Waitress Mystera - _**Updated**_ Note: This is a shared vendor.
 
 # Lynwood
 * 106 - Miranda's Material Shop
