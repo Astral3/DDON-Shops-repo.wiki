@@ -1,7 +1,7 @@
 The following are known Vendor IDs:
 
 # White Dragon Temple
-* 42 - Vicelot's Item Shop/Tonio's Item Shop/Ellen's Item Shop
+* 42 - Vicelot's Item Shop/Tonio's Item Shop/Ellen's Item Shop/Rosa's Item Shop - _**Updated**_ Note: This is a shared vendor. 
 * 44 - Kittredge's Material Shop
 * 45 - Carl's General Shop
 * 51 - Fabio's General Shop (High Orb Exchange)
@@ -10,13 +10,13 @@ The following are known Vendor IDs:
 * 122 - Sally's General Shop*
 
 # Tel
-* 59 - Loura's Item Shop (Pedro's General Store) - **_Updated_**
+* 59 - Loura's Item Shop (Pedro's General Store) - **_Updated_** Note: This is a shared vendor.
 * 60 - Eterna's Equipment Shop (Eterna's Outfitter) - **_Updated_**
 
 # Rotes
 * 42 - Rosa's Item Shop - **_Updated_**
 * 105 - Walter's Material Shop - _**Updated**_
-* 122 - Waitress Mystera - _**Updated**_
+* 122 - Waitress Mystera - _**Updated**_ Note: This is a shared vendor.
 
 # Lynwood
 * 106 - Miranda's Material Shop
